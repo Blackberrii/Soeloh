@@ -34,6 +34,16 @@
   ],
   "activity": [
     {
+      "label": "Starred tubehaus",
+      "url": "https://github.com/biolend83/tubehaus",
+      "created_at": "2026-12-20T12:48:36Z"
+    },
+    {
+      "label": "Member in tubehaus",
+      "url": "https://github.com/biolend83/tubehaus",
+      "created_at": "2026-12-20T12:16:50Z"
+    },
+    {
       "label": "Merge branch 'readme-cleanup-draft-v2' into sync-upstream-main-20261219",
       "url": "https://github.com/Blackberrii/tubehaus/commit/48f81bc8f09b521f4ecff55049f694294310b762",
       "created_at": "2026-12-19T14:22:45Z"
@@ -47,17 +57,7 @@
       "label": "Delete docs/assets/desktop-home.png",
       "url": "https://github.com/Blackberrii/tubehaus/commit/519e744e04b73c7fb1e5a76e691567bbd84ebcaf",
       "created_at": "2026-12-19T14:01:30Z"
-    },
-    {
-      "label": "merged a PR in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus",
-      "created_at": "2026-12-19T14:51:43Z"
-    },
-    {
-      "label": "opened a PR in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus",
-      "created_at": "2026-12-19T14:43:30Z"
     }
   ],
-  "checked_at": "2026-12-20T07:36:38.918148+00:00"
+  "checked_at": "2026-12-20T14:04:05.106916+00:00"
 }
