@@ -34,6 +34,16 @@
   ],
   "activity": [
     {
+      "label": "Delete docs/assets/desktop-shorts.png",
+      "url": "https://github.com/Blackberrii/tubehaus/commit/253e7a86c58b4479d97efb9cea1125f9e89e3ccc",
+      "created_at": "2026-12-19T14:02:16Z"
+    },
+    {
+      "label": "Update README draft downloads to 3.0.0",
+      "url": "https://github.com/Blackberrii/tubehaus/commit/98089b91096c43134ae3f53d33e4298d52a71a2a",
+      "created_at": "2026-12-19T13:13:49Z"
+    },
+    {
       "label": "labeled an issue in tubehaus",
       "url": "https://github.com/biolend83/tubehaus/issues/497",
       "created_at": "2026-12-20T21:27:58Z"
@@ -47,17 +57,7 @@
       "label": "labeled an issue in tubehaus",
       "url": "https://github.com/biolend83/tubehaus/issues/459",
       "created_at": "2026-12-20T21:27:30Z"
-    },
-    {
-      "label": "unlabeled an issue in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus/issues/496",
-      "created_at": "2026-12-20T21:27:14Z"
-    },
-    {
-      "label": "labeled an issue in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus/issues/579",
-      "created_at": "2026-12-20T21:27:01Z"
     }
   ],
-  "checked_at": "2026-12-20T23:03:17.786452+00:00"
+  "checked_at": "2026-12-21T04:00:03.419071+00:00"
 }
