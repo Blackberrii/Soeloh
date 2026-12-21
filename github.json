@@ -34,30 +34,30 @@
   ],
   "activity": [
     {
-      "label": "Delete docs/assets/desktop-shorts.png",
-      "url": "https://github.com/Blackberrii/tubehaus/commit/253e7a86c58b4479d97efb9cea1125f9e89e3ccc",
-      "created_at": "2026-12-19T14:02:16Z"
+      "label": "Delete docs/assets/desktop-music.png",
+      "url": "https://github.com/Blackberrii/tubehaus/commit/aff4552f5111b0f1259f2d8a36b5948d40b20827",
+      "created_at": "2026-12-19T14:01:53Z"
     },
     {
-      "label": "Update README draft downloads to 3.0.0",
-      "url": "https://github.com/Blackberrii/tubehaus/commit/98089b91096c43134ae3f53d33e4298d52a71a2a",
-      "created_at": "2026-12-19T13:13:49Z"
+      "label": "Add Discord support link to README draft",
+      "url": "https://github.com/Blackberrii/tubehaus/commit/995051f807fb87606a16e482c15e47c7e9156222",
+      "created_at": "2026-12-19T13:12:26Z"
     },
     {
-      "label": "labeled an issue in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus/issues/497",
-      "created_at": "2026-12-20T21:27:58Z"
+      "label": "Docs: remove duplicate token warning from README",
+      "url": "https://github.com/Blackberrii/tubehaus/commit/be48f4c69d6a9c1a44189248725f8715b9001f6f",
+      "created_at": "2026-12-19T14:43:01Z"
     },
     {
-      "label": "labeled an issue in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus/issues/458",
-      "created_at": "2026-12-20T21:27:41Z"
+      "label": "Created branch in tubehaus",
+      "url": "https://github.com/Blackberrii/tubehaus",
+      "created_at": "2026-12-19T14:42:52Z"
     },
     {
-      "label": "labeled an issue in tubehaus",
-      "url": "https://github.com/biolend83/tubehaus/issues/459",
-      "created_at": "2026-12-20T21:27:30Z"
+      "label": "Deleted branch in tubehaus",
+      "url": "https://github.com/Blackberrii/tubehaus",
+      "created_at": "2026-12-19T14:26:52Z"
     }
   ],
-  "checked_at": "2026-12-21T04:00:03.419071+00:00"
+  "checked_at": "2026-12-21T11:40:42.196959+00:00"
 }
